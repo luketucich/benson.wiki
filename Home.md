@@ -2,6 +2,7 @@
 
 Progress updates for Benson.
 
+- [November 6, 2026](Weekly-Update-2026-11-06)
 - [October 30, 2026](Weekly-Update-2026-10-30)
 - [October 23, 2026](Weekly-Update-2026-10-23)
 - [September 25, 2026](Weekly-Update-2026-09-25)
